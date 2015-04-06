@@ -1,4 +1,4 @@
 Welcome to the participacao-sitebase wiki!
 
-*[[HOTFIX01]]
+*[[HOTFIX01 HEADER]]
 *[[SPRINT ABRIL01]]

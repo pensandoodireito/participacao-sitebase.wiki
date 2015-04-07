@@ -1,3 +1,4 @@
+Relativo à Issue #41
 ### Modificações necessárias via painel de admin
 * Criar os menus:
     * Primário (que será o menu principal)

@@ -10,3 +10,5 @@ A classes CSS utilizadas nos itens do menu primário são:
 * *navegacao-destaque-item col-xs-6 col-md-4*
 
 No menu secundário não é necessário utilizar nenhuma classe extra.
+
+ATENÇÃO: Cuidado ao criar os menus nos subsites, provavelmente você deverá utilizar a opção "Link" para conseguir fazer com que os itens dos menus sejam vinculados ao "root site" e não ao subsite. Por exemplo: "marcocivil/o-que-e/" ao invés de "/o-que-e/"

@@ -1,0 +1,2 @@
+Após cada alteração que fizer no admin, você deverá **salvar os links permanentes**.
+Para fazer isto vá em "Configurações" > "Links Permanentes" e apenas clique em salvar. A princípio não é necessária nenhuma edição nesta página. 

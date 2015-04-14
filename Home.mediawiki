@@ -1,5 +1,5 @@
 Welcome to the participacao-sitebase wiki!
 
-*[[Salvando os Links Permanentes para o corretos funcionamento do site]]
+*[[Salvando os Links Permanentes para o correto funcionamento do site]]
 *[[HOTFIX01 HEADER]]
 *[[SPRINT ABRIL01]]

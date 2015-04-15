@@ -9,7 +9,7 @@ Relativo à Issue #41
     - na opção "Posições no Tema" selecione Menu Primário ou Menu Secundário (de acordo com o menu que está criando)
  - No menu lateral esquerdo (Páginas) vá em Links* e use para URL o endereço /nomedapagina (ex.: /publicacoes) e em Texto do Link use o nome do item que deve ser exibido no menu (ex: Publicações). Clique em Adicionar ao Menu. Faça este passo para todos os itens deste menu.
 
-## INSTRUÇÕES ESPECÍFICAS PARA A PERSONALIZAÇÃO DO MENU PRINCIPAL: ==
+### INSTRUÇÕES ESPECÍFICAS PARA A PERSONALIZAÇÃO DO MENU PRINCIPAL
 Para que o menu PRINCIPAL fique com o layout correto é necessário habilitar a **classe** e a **descrição** dos itens do menu. Para fazer isto, vá em "Opções de Tela", no topo superior direito da tela de edição do menu e habilite as opções:
   - Em "Mostrar propriedades avançadas de menu" selecione "Classes CSS" e "Descrição".
 

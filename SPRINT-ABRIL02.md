@@ -11,5 +11,5 @@ https://github.com/pensandoodireito/participacao-sitebase/issues/11
 ## Todos elementos necessários para a sprint funcionar
 
 * Ativar o plugin contact-form
-** Configurar o formulário de contato
-** Criar página contato e inserir o shortcode lá
+    * Configurar o formulário de contato
+    * Criar página contato e inserir o shortcode lá

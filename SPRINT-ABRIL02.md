@@ -8,7 +8,7 @@ Se possível ler o exposto em:
 https://github.com/pensandoodireito/participacao-sitebase/issues/11
 
 
-== Todos elementos necessários para a sprint funcionar ==
+## Todos elementos necessários para a sprint funcionar
 
 * Ativar o plugin contact-form
 ** Configurar o formulário de contato

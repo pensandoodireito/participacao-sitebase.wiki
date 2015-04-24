@@ -1,5 +1,10 @@
+== Changelog ==
+
+[[Issues incluídas nessa sprint|https://github.com/pensandoodireito/participacao-sitebase/issues?utf8=%E2%9C%93&q=is%3Aclosed+is%3Aissue+milestone%3A%22Sprint+Abril01%22+]]
+
 == Todos elementos necessários para a sprint funcionar ==
 
+* Clicar em Configurações -> Links Permanentes -> Salvar
+
 === Criação de páginas no painel de admin do wordpress ===
-* Item 1
-* Item 2
+* "O que é"

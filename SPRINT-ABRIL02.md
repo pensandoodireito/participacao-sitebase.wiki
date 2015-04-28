@@ -9,7 +9,11 @@ https://github.com/pensandoodireito/participacao-sitebase/issues/11
 
 
 ## Todos elementos necessários para a sprint funcionar
-
-* Ativar o plugin contact-form
-    * Configurar o formulário de contato
-    * Criar página contato e inserir o shortcode lá
+### Contact-Form
+#### Instalação manual
+* Baixar o plugin (__contact-form-plugin__) em https://wordpress.org/plugins/contact-form-plugin/
+* Extrair em src/wp-content/plugins
+* Ativar o plugin na "rede" do wordpress em: http://localhost/wp-admin/network/plugins.php
+* Configurar o form de contato em: http://localhost/wp-admin/admin.php?page=contact_form.php&action=additional  (Corrigir o campo **FROM**)
+* Se não houver, criar uma nova página chamada "Contato".
+* Adicionar o shortcode do formulário de contato no corpo página: [contact_form] 

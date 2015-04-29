@@ -1,3 +1,6 @@
+## Changelog
+[Lista de issues fechadas nessa sprint](https://github.com/pensandoodireito/participacao-sitebase/issues?utf8=%E2%9C%93&q=is%3Aclosed+is%3Aissue+milestone%3A%22Sprint+Abril02%22+)
+
 ## Atualizar base de dados
 Foi subida uma nova versão da base de dados de desenvolvimento do projeto no repositório **participacao-sitebase**. É preciso substituir a base local no ambiente de desenvolvimento pela base nova.
 O arquivo está em "participacao-sitebase/db" e está compactado.

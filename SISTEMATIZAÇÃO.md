@@ -28,4 +28,5 @@ Faça os ajustes desejados nos campos abaixo.
 
 Por fim, copie o shortcode do formulário. Ele está no começo da página e será parecido com:
 > [contact-form-7 id="416" title="Contribuição Decreto"]
+
 e adicione-o no content da página "sistematização" pela interface admin do wordpress.

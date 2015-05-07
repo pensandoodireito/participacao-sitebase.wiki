@@ -1,4 +1,5 @@
-* Criar a página (Page) "Sistematização" (/sistematizacao) no admin do sub-site do Marco Civil da Internet.
+ * Criar a página (Page) "Sistematização" (/sistematizacao) no admin do sub-site do Marco Civil da Internet.
+ * Criar a página (Page) "Debate em números" (/sistematizacao) no admin do sub-site do Marco Civil da Internet.
 
 ***
 ## Form de Envio de Contribuições

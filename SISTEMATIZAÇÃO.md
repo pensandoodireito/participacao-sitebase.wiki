@@ -1,7 +1,7 @@
- * Criar a página (Page) "Sistematização" (/sistematizacao) no admin do sub-site do Marco Civil da Internet.
- * Criar a página (Page) "Debate em números" (/debate-em-numeros) no admin do sub-site do Marco Civil da Internet.
+## Criação de Páginas (Pages)
+Desativar e Reativar o tema "Marco Civil" para que sejam criadas as páginas necessárias.
+(Sistematização e Debate em Números)
 
-***
 ## Form de Envio de Contribuições
 Referente à issue: pensandoodireito/participacao-sitebase#97
 

@@ -7,4 +7,4 @@
 * Clicar em Configurações -> Links Permanentes -> Salvar
 
 === Criação de páginas no painel de admin do wordpress ===
-* "O que é"
+Desativar e reativar o tema "Pensando o Direito" para que a página ("O que é?") seja criada.

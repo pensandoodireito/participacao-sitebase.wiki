@@ -1,0 +1,1 @@
+Para inclusão de ideias e referências que podem ajudar no processo de participação.

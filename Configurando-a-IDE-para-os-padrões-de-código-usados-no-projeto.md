@@ -15,8 +15,8 @@ Todo o código do **Pensando o Direito** (temas e plugins) já segue os padrões
 
 Para aplicar a formatação do código-fonte siga os seguintes passos:
 
-1- Abra o menu `Code` > `Reformat Code`.
-2- Na janela que irá aparecer selecione `Run`.
+1. Abra o menu `Code` > `Reformat Code`.
+2. Na janela que irá aparecer selecione `Run`.
 
 Você pode aplicar a reformatação do código tanto em um trecho de código selecionado no arquivo que você estiver editando atualmente, no arquivo completo ou em vários arquivos, diretórios e subdiretórios caso você os selecione a partir da aba `Project` na lateral esquerda da IDE.
 
